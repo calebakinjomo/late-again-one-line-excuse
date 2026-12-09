@@ -7,7 +7,7 @@ Writes one line -- the funniest single excuse for arriving late -- to
 
 import os
 
-EXCUSE = "Sorry I'm late \u2014 I got stuck behind a hearse and it felt rude to overtake."
+EXCUSE = "Sorry I'm late \u2014 I got stuck behind a hearse and overtaking felt rude."
 
 
 def main():
